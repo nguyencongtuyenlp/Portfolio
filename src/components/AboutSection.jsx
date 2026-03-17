@@ -26,7 +26,7 @@ export const AboutSection = () => {
                         <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
                             <a href="#contact" className="cosmic-button">Get In Touch</a>
                             <a
-                                href="/Nguyen_Cong_Tuyen_CV.pdf"
+                                href={`${import.meta.env.BASE_URL}Nguyen_Cong_Tuyen_CV.pdf`}
                                 download
                                 className="liquid-glass px-6 py-2"
                             >
@@ -39,7 +39,7 @@ export const AboutSection = () => {
                         <div className="flex flex-col items-center gap-4">
                             <div className="w-40 h-40 rounded-full overflow-hidden border-2 border-primary/60 shadow-lg">
                                 <img
-                                    src="/avt.jpg"
+                                    src={`${import.meta.env.BASE_URL}avt.jpg`}
                                     alt="Nguyen Cong Tuyen"
                                     className="w-full h-full object-cover"
                                 />

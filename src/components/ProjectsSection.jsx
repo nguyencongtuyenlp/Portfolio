@@ -1,11 +1,13 @@
 import { ArrowRight, ExternalLink, Github, Lock } from "lucide-react"
 
+const withBase = (p) => `${import.meta.env.BASE_URL}${p.replace(/^\//, "")}`
+
 const projects = [
     {
         id: 1,
         title: "VIVOHOME AI Assistant",
         description: "Multimodal AI Agent for an electronics store — automates product consultation and pricing via RAG (specs/price lookup) and Vision (reading model codes from product labels). Deployed on internal server, actively generating revenue.",
-        image: "/projects/project1.png",
+        image: withBase("/projects/project1.png"),
         tags: ["Python", "vLLM", "Qwen2-VL", "ChromaDB", "RAG", "Gradio", "Docker"],
         demoUrl: null,
         githubUrl: "https://github.com/nguyencongtuyenlp/vivohome-ai-assistant-",
@@ -17,7 +19,7 @@ const projects = [
         id: 2,
         title: "RT-FRIS",
         description: "Built the main model for the RT-FRIS project, which has been commercialized and started generating revenue from early 2026. The source code was also developed and licensed/sold to the team.",
-        image: "/projects/project2.png",
+        image: withBase("/projects/project2.png"),
         tags: ["Python", "PyTorch", "YOLOv8", "OpenCV", "FastAPI", "Docker"],
         demoUrl: "https://rt-fris.vercel.app",
         githubUrl: null,
@@ -29,7 +31,7 @@ const projects = [
         id: 3,
         title: "Offline Document OCR Extractor",
         description: "Intelligent Document Processing (IDP) system for scanned documents and images. Supports Vietnamese text, exports structured JSON. Combines CNN-based PaddleOCR for detection and Transformer-based VietOCR for recognition — runs fully offline.",
-        image: "/projects/project3.png",
+        image: withBase("/projects/project3.png"),
         tags: ["Python", "PaddleOCR", "VietOCR", "OpenCV", "Gradio", "Docker"],
         demoUrl: null,
         githubUrl: "https://github.com/nguyencongtuyenlp/IDP",
@@ -41,7 +43,7 @@ const projects = [
         id: 4,
         title: "Multi-Attribute Vehicle Recognition System",
         description: "Developed a vehicle detection system capable of detecting all types of license plates, performing license plate recognition, identifying 26 vehicle brands, detecting main vehicle colors, and integrating with traffic/security surveillance cameras; the project is currently being integrated into several camera locations.",
-        image: "/projects/project4.jpg",
+        image: withBase("/projects/project4.jpg"),
         tags: ["Python", "PyTorch", "YOLOv8", "EfficientNet-B1", "OpenCV", "GStreamer", "Computer Vision"],
         demoUrl: null,
         githubUrl: "https://github.com/nguyencongtuyenlp/DSP_Project",
